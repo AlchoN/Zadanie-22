@@ -39,7 +39,7 @@ public class LocationController {
 
         if(geodataOptional.isPresent()) {
             Geodata geodata = geodataOptional.get();
-        String url = String.format("http://weather/weather?latitude=%f&longitude=%f", geodata.getLatitude(), geodata.getLongitude());
+        String url = String.format("http://weather/weather?lat=%f&lon=%f", geodata.getLatitude(), geodata.getLongitude());
         Weather weather = restTemplate.getForObject(url, Weather.class);
         return ResponseEntity.ok(weather);
         }
