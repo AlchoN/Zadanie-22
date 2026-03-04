@@ -11,7 +11,7 @@
 	<groupId>com.example</groupId>
 	<artifactId>weather</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>weather</name>
+	<name>Weather</name>
 	<description>Weather Service</description>
 	<url/>
 	<licenses>

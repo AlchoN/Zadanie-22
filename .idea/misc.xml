@@ -11,13 +11,6 @@
         <option value="$PROJECT_DIR$/LocationService/Location/pom.xml" />
       </list>
     </option>
-    <option name="ignoredFiles">
-      <set>
-        <option value="$PROJECT_DIR$/Gateway/pom.xml" />
-        <option value="$PROJECT_DIR$/LocationService/Location/pom.xml" />
-        <option value="$PROJECT_DIR$/PersonService/Person/pom.xml" />
-      </set>
-    </option>
     <option name="workspaceImportForciblyTurnedOn" value="true" />
   </component>
   <component name="ProjectRootManager" version="2" project-jdk-name="24" project-jdk-type="JavaSDK">

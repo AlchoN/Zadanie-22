@@ -7,7 +7,10 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="weather" />
+        <module name="location" />
         <module name="discovery-server" />
+        <module name="gateway" />
+        <module name="person" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
@@ -21,6 +24,9 @@
       <module name="demo" options="-parameters" />
       <module name="demo (1)" options="-parameters" />
       <module name="discovery-server" options="-parameters" />
+      <module name="gateway" options="-parameters" />
+      <module name="location" options="-parameters" />
+      <module name="person" options="-parameters" />
       <module name="weather" options="-parameters" />
       <module name="weather (1)" options="-parameters" />
     </option>
